@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyNet</title>
+    <link href="https://fonts.googleapis.com/css?family=Courgette|Open+Sans&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: black;
+            font-family: 'Open Sans', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        section {
+            height: 100%;
+            width: 100%;
+            display: grid;
+            place-items: center;
+            grid-template-rows: auto auto auto;
+            position: relative;
+            background: radial-gradient(#333, #000);
+        }
+
+        .leaf {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .leaf div {
+            position: absolute;
+            display: block;
+        }
+
+        .leaf div:nth-child(1) { left: 20%; animation: fall 15s linear infinite; animation-delay: -2s; }
+        .leaf div:nth-child(2) { left: 70%; animation: fall 15s linear infinite; animation-delay: -4s; }
+        .leaf div:nth-child(3) { left: 10%; animation: fall 20s linear infinite; animation-delay: -7s; }
+        .leaf div:nth-child(4) { left: 50%; animation: fall 18s linear infinite; animation-delay: -5s; }
+        .leaf div:nth-child(5) { left: 85%; animation: fall 14s linear infinite; animation-delay: -5s; }
+        .leaf div:nth-child(6) { left: 15%; animation: fall 16s linear infinite; animation-delay: -10s; }
+        .leaf div:nth-child(7) { left: 90%; animation: fall 15s linear infinite; animation-delay: -4s; }
+
+        @keyframes fall {
+            0% {
+                opacity: 1;
+                top: -10%;
+                transform: translateX(20px) rotate(0deg);
+            }
+            20% { opacity: 0.8; transform: translateX(-20px) rotate(45deg); }
+            40% { transform: translateX(-20px) rotate(90deg); }
+            60% { transform: translateX(-20px) rotate(135deg); }
+            80% { transform: translateX(-20px) rotate(180deg); }
+            100% {
+                top: 110%;
+                transform: translateX(-20px) rotate(225deg);
+            }
+        }
+
+        .leaf1 { transform: rotateX(180deg); }
+
+        h1 {
+            font-family: 'Courgette', cursive;
+            font-size: 4em;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: #ffcc00;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7),
+                         -3px -3px 10px rgba(255, 255, 255, 0.3);
+            animation: textGlow 1.5s infinite alternate;
+            z-index: 1;
+        }
+
+        
+
+        .wcomtxt, .smalltxt2, .usertxt {
+            opacity: 60%;
+            color: #ddd;
+            margin: 0;
+            letter-spacing: 2px;
+            z-index: 1;
+        }
+
+        .usertxt {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            color: #6da0c9;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7),
+                         -3px -3px 10px rgba(255, 255, 255, 0.3);
+            animation: textGlow 1.5s infinite alternate;
+        }
+        .smalltxt2{
+            position: relative;
+    bottom: 120px;
+        }
+        .wcomtxt, .usertxt{
+                position: relative;
+    top: 100px;
+        }
+
+        @media only screen and (max-width: 600px) {
+            h1 {
+                font-size: 3.8em!important;
+            }
+            .smalltxt2{
+            position: relative;
+    bottom: 130px!important;
+    font-size:15px!important;
+        }
+        }
+       
+        
+
+    </style>
+</head>
+<body>
+   
+    <section>
+
+        <p class="usertxt">Dear $(username)!</p>
+        <h3 class="wcomtxt">Welcome To</h3>
+        <h1 style="font-size:100px;">Skynet</h1>
+        <h3 class="smalltxt2">Fastest WiFi Internet Services</h3>
+
+        <div class="leaf">
+            <div><img src="assets/malik/Fall-Autumn-Leaves-Transparent-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Pictures-Collage-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Clip-Art-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Green-Leaves-PNG-File.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Transparent-Autumn-Leaves-Falling-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+        </div>
+
+        <div class="leaf leaf1">
+            <div><img src="assets/malik/Fall-Autumn-Leaves-Transparent-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Pictures-Collage-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Clip-Art-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Green-Leaves-PNG-File.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Transparent-Autumn-Leaves-Falling-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+        </div>
+
+        <div class="leaf leaf2">
+            <div><img src="assets/malik/Fall-Autumn-Leaves-Transparent-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Pictures-Collage-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Autumn-Fall-Leaves-Clip-Art-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Green-Leaves-PNG-File.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Transparent-Autumn-Leaves-Falling-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+            <div><img src="assets/malik/Realistic-Autumn-Fall-Leaves-PNG.png" alt="Leaf" height="75px" width="75px"></div>
+        </div>
+    </section>
+</body>
+</html>
